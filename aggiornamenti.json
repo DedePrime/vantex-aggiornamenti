@@ -23,13 +23,14 @@
         "immagini\\ipogeo_3.jpg",
         "immagini\\ipogeo_4.jpg",
         "immagini\\ipogeo_5.jpg"
-      ]
+      ],
+      "trailer": "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/ipogeo_trailer.mp4"
     }
   ],
   "launcher": {
-    "version": "2.4.2",
+    "version": "2.5.0",
     "url": "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/VantexLauncher.exe",
-    "sha256": "9bdf16814ef92eb4aa3584d8872c10a1000b7a49616b00810654f4cdfb1eaad6",
-    "size": 15538688
+    "sha256": "a5934ec8ef060dec69750074b661512f89d2b88249cc03b9b959facf95a30668",
+    "size": 15586304
   }
 }
