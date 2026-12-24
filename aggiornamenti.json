@@ -13,24 +13,24 @@
       "updated": "2026-12-24",
       "developer": "Vantex Studio",
       "genre": "Horror",
-      "players": "1, oppure multiplayer online",
-      "languages": "12, italiano incluso",
-      "description": "Cinque livelli sottoterra: trova i pezzi, riattiva il quadro, abbassa le leve, scopri il codice ed esci.\n\nParla con chi incontri: le tue risposte decidono chi esce con te e cambiano il finale. Quando senti arrivare il mostro, nasconditi nell'armadietto e trattieni il respiro.\n\nSe attivi il microfono, il mostro ti sente quando parli forte. L'audio non viene registrato né inviato.\n\nIn multiplayer crei una stanza e dai il codice agli amici.",
+      "players": "1, or online multiplayer",
+      "languages": "12, including English",
+      "description": "Five levels underground: find the parts, power up the fuse box, pull the levers, work out the code and get out.\n\nTalk to the people you meet: your answers decide who leaves with you and change the ending. When you hear the monster coming, hide in the locker and hold your breath.\n\nIf you turn on the microphone, the monster hears you when you speak loudly. The audio is never recorded or sent.\n\nIn multiplayer, create a room and give the code to your friends.",
       "news": "",
       "screenshots": [
-        "immagini\\ipogeo_1.jpg",
-        "immagini\\ipogeo_2.jpg",
-        "immagini\\ipogeo_3.jpg",
-        "immagini\\ipogeo_4.jpg",
-        "immagini\\ipogeo_5.jpg"
+        "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/ipogeo_1.jpg",
+        "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/ipogeo_2.jpg",
+        "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/ipogeo_3.jpg",
+        "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/ipogeo_4.jpg",
+        "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/ipogeo_5.jpg"
       ],
       "trailer": "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/ipogeo_trailer.mp4"
     }
   ],
   "launcher": {
-    "version": "2.5.0",
+    "version": "2.5.1",
     "url": "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/VantexLauncher.exe",
-    "sha256": "a5934ec8ef060dec69750074b661512f89d2b88249cc03b9b959facf95a30668",
-    "size": 15586304
+    "sha256": "c5f0d0bb3ef0c056192454ea45a376c51b096feb8932d9b733fed8fc76c5fa20",
+    "size": 15605760
   }
 }
