@@ -27,9 +27,9 @@
     }
   ],
   "launcher": {
-    "version": "2.4.1",
+    "version": "2.4.2",
     "url": "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/VantexLauncher.exe",
-    "sha256": "ac63781e7fafc26493bc41a4361b9c9d1da877554ca76f8a78fcab1025c04817",
-    "size": 15550976
+    "sha256": "9bdf16814ef92eb4aa3584d8872c10a1000b7a49616b00810654f4cdfb1eaad6",
+    "size": 15538688
   }
 }
