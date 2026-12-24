@@ -1,0 +1,35 @@
+{
+  "giochi": [
+    {
+      "id": "ipogeo",
+      "name": "IPOGEO",
+      "url": "https://www.dropbox.com/scl/fi/oyhi526ygp1uu2lmy4du1/IPOGEO.zip?rlkey=li0dgegnj4ko6l277mge0ut8j&dl=1",
+      "sha256": "cda7360ea55b76d4a02a9161506fff779072d5ac6a2171a9397c3d9c9793c008",
+      "size": 317437742,
+      "exe": "IPOGEO.exe",
+      "cover": "immagini\\ipogeo_copertina.png",
+      "hero": "immagini\\ipogeo_sfondo.jpg",
+      "version": "1.2",
+      "updated": "2026-12-24",
+      "developer": "Vantex Studio",
+      "genre": "Horror",
+      "players": "1, oppure multiplayer online",
+      "languages": "12, italiano incluso",
+      "description": "Cinque livelli sottoterra: trova i pezzi, riattiva il quadro, abbassa le leve, scopri il codice ed esci.\n\nParla con chi incontri: le tue risposte decidono chi esce con te e cambiano il finale. Quando senti arrivare il mostro, nasconditi nell'armadietto e trattieni il respiro.\n\nSe attivi il microfono, il mostro ti sente quando parli forte. L'audio non viene registrato né inviato.\n\nIn multiplayer crei una stanza e dai il codice agli amici.",
+      "news": "",
+      "screenshots": [
+        "immagini\\ipogeo_1.jpg",
+        "immagini\\ipogeo_2.jpg",
+        "immagini\\ipogeo_3.jpg",
+        "immagini\\ipogeo_4.jpg",
+        "immagini\\ipogeo_5.jpg"
+      ]
+    }
+  ],
+  "launcher": {
+    "version": "2.3.0",
+    "url": "https://raw.githubusercontent.com/DedePrime/vantex-aggiornamenti/main/VantexLauncher.exe",
+    "sha256": "b08ec1cdce0fe702c776b147f7df4f85263dbcb519a18c1a36e5e763cd252a0f",
+    "size": 15710208
+  }
+}
